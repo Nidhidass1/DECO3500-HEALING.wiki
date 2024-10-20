@@ -188,6 +188,9 @@ The observations conducted at the University of Queensland revealed valuable ins
 This week we all worked on the presentation which is due in week 6.
 In this presentation, we talked about our domain, our audience and the design opportunity, concepts and previous attempts.
 
+Presentation Feedback - Good description of the problem space, identified issues and gaps within the space. Proposed concepts where not social or mobile technology. Slides had spelling mistakes and grammartical inconsistencies. Identified previous attempts downfalls proficiently. Customisation is highlighted as a method to improve previous attempts but didn't expand on how to tailor to a users needs, would be helpful to identify those needs. Plan of work was sufficient and does have useful user consultation methods. Was on time and had some relevant visual aids. Social and mobile technology are concepts you need to review again as it's clear you don't fully grasp them in the context of those course.
+
+
 
 
 
