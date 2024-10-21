@@ -189,6 +189,14 @@ This week we all worked on the presentation which is due in week 6.
 In this presentation, we talked about our domain, our audience and the design opportunity, concepts and previous attempts.
 
 Presentation Feedback - Good description of the problem space, identified issues and gaps within the space. Proposed concepts where not social or mobile technology. Slides had spelling mistakes and grammartical inconsistencies. Identified previous attempts downfalls proficiently. Customisation is highlighted as a method to improve previous attempts but didn't expand on how to tailor to a users needs, would be helpful to identify those needs. Plan of work was sufficient and does have useful user consultation methods. Was on time and had some relevant visual aids. Social and mobile technology are concepts you need to review again as it's clear you don't fully grasp them in the context of those course.
+ 
+To make our prototype more social we introduce our mentor program and calling their friends or family in need. When a user pass by the added smoking zone location, they will get a notification and if they are craving to smoke they can call someone and talk about it but if someone is not available to call they can reach out our 24/+mentor program.
+
+
+We started working on our prototype design. 
+Week 8
+
+
 
 
 
