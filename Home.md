@@ -26,9 +26,9 @@ What causes you to smoke or vape?
 When covid hit, things were not so great at home. I was living at my family at that time, and things were getting quite stressful. So that's when I started smoking. It started with cigarettes and then waves, too.
 If there was any system that helped you quit, what feature would it need to have? I don't know about features that would make me quit smoking, and not necessarily pattern based. I think it would be more of a transition, first into, I think nicotine pills or gums, and then I would eventually quit smoking. But I don't know about any exact features.
 Okay, and the next question, would a prototype that helped you track your smoking? Help you? If yes, why? 
-I mean, I'm already pretty aware about how much I smoke and how much I weep throughout the day, noting it down somewhere. If I have to do it myself manually, then it wouldn't be of much help. If it could automate the amount of time I would I am smoking or weeping in a day. That would be pretty that would be pretty great. Also, if you put something on the way to track the number of times I would I'm vaping, that would get pretty irritating. And I wouldn't consciously put it, put it on the web myself. 
+I mean, I'm already pretty aware about how much I smoke and how much I weep throughout the day, noting it down somewhere. If I have to do it myself manually, then it wouldn't be of much help. If it could automate the amount of time I would I am smoking or weeping in a day. That would be pretty great. Also, if you put something on the way to track the number of times I would I'm vaping, that would get pretty irritating. And I wouldn't consciously put it, put it on the web myself. 
 Okay, who does social community online help you quit?
-No, I find those pretty cringy. The social community gathering thing about quitting smoking and weeping.
+No, I find those pretty cringy. The social community gathering thing about quitting smoking and weeping. Also, I do not feel comfortable having my parents and friends find out that I smoke so social community might not be good for me.
 Why do you find them cringe? 
 I mean, I already know the adverse effects and the way they communicate the message makes me cringe. 
 Okay, have you ever tried using an application before? If yes, how effective was it?
@@ -63,7 +63,7 @@ like, what was the reason you started smoking?
 It's my curiosity. I just wanted to know how it feels when I smoke. Oh, and how does it feel?
 It feels good, but it's not good for health, I know.
 And what would motivate you to quit?
-It's health concerns primarily. And once you start smoking, and when it becomes five to six years, you will start feeling something inside everybody. You feel like you want to quit, you will get that urge to quit. 
+It's health concerns primarily. And once you start smoking, and when it becomes five to six years, you will start feeling something inside everybody. You feel like you want to quit, you will get that urge to quit. If I could visualize my progress it would help me to find motivation to quit smoking I think, visualization helps me with everything.
 So your main motivation is health concerns. 
 Yeah. So if there was any system that helped you quit, what feature would you recommend to have? 
 I don't think a particular feature can help you to quit. It's, it's, it's almost, it's everything based on what you feel inside. It's all about your thoughts. So I don't think any systems can help you. 
@@ -99,9 +99,9 @@ Yes, which is why I have brought down the count, and I eventually have to stop.
 And what causes you to smoke?
 Stress most, most most of the time it's it's habitual right now, anytime I have stuff in my mind, I just go out and I have a smoke. I start this off by actually having conversations with friends. You know, it used to be fun, and you get the most deep conversations when you smoke with your friends, so chai and smokes, yeah. 
 And as you said, like you are trying to quit. What motivates you to quit? 
-I just know that it's unhealthy and it's not good for me in the long run. So that's the main reason that I'm trying to quit, and I'm always maintaining health in every other aspect. I work out, run occasionally, and this is the only habit that is bad for my health. So I just want to get rid of it. 
+I just know that it's unhealthy and it's not good for me in the long run. So that's the main reason that I'm trying to quit, and I'm always maintaining health in every other aspect. I work out, run occasionally, and this is the only habit that is bad for my health. So I just want to get rid of it.  I was able to keep up with the gym because of streaks so maybe that would help with quitting. 
 If there was any system that helped you to quit, what features would it need to have?
-I'm not sure what you mean by system.
+Streaks and maybe like location tracking to remind me not to smoke when I am near smoke areas. When I am with my friends they tell me not to smoke but if I am alone sometimes I just go smoke.
 System, like, if you ever tried using any application that helps you to quit, any app that that like that, what we call it, that can help you to quit smoking?
 I haven't really used any application, but speaking from experience, I don't really think any application can help with quitting smoking. For a person to quit smoking, he has to feel it by himself, or he needs to have a reason to quit smoking. For example, my dad quit smoking when he found out that my sister has wheezing like asthma, and that was good enough reason for him to quit, and he quit within a month. For me right now, it's just the health factor, yeah. 
 But if there any system someone tried to like, if he's not, if he's unable to quit by himself or herself, but he wants to use an external factor that would be an application or something. So what feature do you recommend it should have? 
