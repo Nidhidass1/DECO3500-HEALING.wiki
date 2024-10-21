@@ -5,7 +5,7 @@ We decided on our topic which is - Helping people quit smoking.
 How we ended up here? The majority of our team did their "Design Implications and Opportunities" in health-related issues. After discussing everyone's topic we liked the smoking and vaping addiction. So we all agreed on this one and decided to choose our topic as - Helping people quit smoking.
 
 # Initial idea
-Our initial idea was to attach a tracker on vape and track the user smoke chemicals 
+Our initial idea was to attach a tracker on vape and track the user smoke chemicals and help user to quit the smoking and informing them how much chemicals they are consuming and what can they led you in future in terms of health conditions.
 ## Literature Review
 We all decided to do a literature review as the first step of our research. We all completed our literature review and all the insights we wrote down in our main Document.
 
