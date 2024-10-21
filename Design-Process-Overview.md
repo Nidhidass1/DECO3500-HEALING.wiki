@@ -92,7 +92,12 @@ Finally, we conducted a final round of interviews, and the key findings led to o
 2.	Streaks System: Users are rewarded for the number of smoke-free days they accumulate. The streaks page initially only showed progress, but now it also highlights more detailed health benefits. 
 3.	Location-Based Notifications: When users approach locations they have identified as their usual smoking spots, they receive a notification asking if they need help. If they select “yes,” they are taken to the social support page, where they can choose to speak with friends, family, or a professional from a 24/7 addiction support hotline. Image 6 below shows our final Figma iteration before the inclusion of the streak’s benefits feature. 
 
-![image](https://github.com/user-attachments/assets/9c12b3df-bf35-4873-9c8d-55f68688b1fd)
+![image](https://github.com/user-attachments/assets/3d37adbe-2fac-4a09-af11-0796884495e4)
+![image](https://github.com/user-attachments/assets/b73adbcb-a5c4-4b66-b58d-0153f4822593)
+![image](https://github.com/user-attachments/assets/7fa766d1-6813-495d-b2bc-50a6a180c8f9)
+![image](https://github.com/user-attachments/assets/d640f895-86e8-4758-94f1-0981db7b359a)
+![image](https://github.com/user-attachments/assets/3c22d0f3-2986-4f10-b2ff-13676130fa95)
+
 
 Image 6 – Final iteration.
  
