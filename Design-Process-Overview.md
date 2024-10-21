@@ -7,14 +7,14 @@ Link to prototype: https://deco-3500updated-main.vercel.app/
 How to deploy:
 In vs code open terminal, write:
 npm run dev
-# or
+or
 yarn dev
-# or
+or
 pnpm dev
-# or
+or
 bun dev
 
-Then open [the](http://localhost:3000/) local host link with your browser to see the result
+Then open the local host link with your browser to see the result
 
 
 
@@ -27,7 +27,7 @@ Then open [the](http://localhost:3000/) local host link with your browser to see
 
 
 
-DESIGN PROCESS OVERVIEW
+# DESIGN PROCESS OVERVIEW
 
 
 
@@ -46,10 +46,12 @@ Pranav  Krishna Biju
  Xingyu / Sean Fu
 Nidhi Dass
 Mahomed Karimshah
-Introduction
+
+
+## Introduction
 Resist is a mobile app designed to help University of Queensland students quit smoking through goal tracking, social support, a streak system, and location tracking. University students often struggle with smoking due to stress and social pressures, which we aimed to address. Through iterative feedback from user research like interviews and testing, we refined Resist based on user-centred design principles.
 
-Identifying the Problem and Conducting Research
+## Identifying the Problem and Conducting Research
 Early research into apps like Smoke Free and Quit Now! showed they focused on education and reminders, lacking strong social features or customization. Our literature review highlighted the importance of social support and behavioural triggers in quitting smoking.
 We found that “providing social support to others is the biggest contributing factor” in quitting (Sweeney 2021), and that “cognitive behavioral therapy” is key to successful smoking cessation (Aigner 2023). These insights shaped our early design decisions. Initially in our sketches we planned on implementing social support using a social feed such as an online forum, where users would be able to post about their journey and their friends and family would be able to like and comment on their posts and gratify them. In our first standup, tutors helped us identify that a social feed didn’t fully leverage social/mobile technology. We also planned to integrate cognitive behavioural therapy through educational courses. See Image 1 below.
  
@@ -118,10 +120,11 @@ Image 8 – Updated goal tracking page
  
 Image 9 – Benefits shown on streak page
 Finally, a challenge we faced was how to keep users motivated if they break streaks, so we implemented a feature to save chats with previous people on similar streaks that users have built relationships with to help them feel comfortable to come back to the application to talk to them and start up a new streak. In the future we plan on implementing a more detailed feature such as extra support for streak-breakers and streak-recovery plans to help users come back.
-Social and Mobile Concepts
+
+## Social and Mobile Concepts
  Our design integrates key social and mobile computing concepts: Location-awareness via geofencing, collaboration through connections with peers and professionals, location-specific notifications, and activity tracing based on smoking habits.
 
-Conclusion
+## Conclusion
 The design process of Resist was guided by continuous user engagement and testing, using interviews, observations as well as feedback from the standups. 
 In conclusion, Resist is an innovative approach to helping university students quit smoking, combining mobile and social computing technologies. Our user-centred design process ensured that each feature directly addresses the needs and preferences of our target audience, resulting in a solution that is both engaging and effective, by creating what our users want.
 
