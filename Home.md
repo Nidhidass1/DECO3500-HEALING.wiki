@@ -193,8 +193,94 @@ Presentation Feedback - Good description of the problem space, identified issues
 To make our prototype more social we introduce our mentor program and calling their friends or family in need. When a user pass by the added smoking zone location, they will get a notification and if they are craving to smoke they can call someone and talk about it but if someone is not available to call they can reach out our 24/+mentor program.
 
 
-We started working on our prototype design. 
-Week 8
+We started working on our prototype wireframes.
+<img width="1389" alt="1000016879" src="https://github.com/user-attachments/assets/6ecea227-6fcf-418f-9777-4be7c22c2ece">
+
+ 
+# Week 8
+Week 8 standup prototype: The proposed solution is mobile computing but how will you going justify for the location.
+![1000016880](https://github.com/user-attachments/assets/3d393df0-3f10-4730-b9ef-e9490692d49c)
+
+To justify location we think about 
+physical cal map of uq with Lego to move around in the model, when the price moves to a specific location a notification comes on their phone - this is a simulation of the location notification.
+
+# Updated prototype 
+![1000016881](https://github.com/user-attachments/assets/92d47f90-d8b0-431d-8d27-e267598bf177)
+
+# Week 10
+Standup feedback: 1) does adding location forces users to find other places? calling someone when at a location can cause shame increasing anxiety to cause smoking in the first place. 2) think about another methods rather than a mobile app, maybe a physical product. 3) When testing with users, it would be more effective if they had a physical prototype to play with. 4) how do u make sure there is always a person to talk to during a session. 5) don't disregard a 'leaderboard' or incentive rewards.
+
+1. Does adding location forces users to find other places? Calling someone when at a location can cause shame increasing anxiety to cause smoking in the first place.
+To solve this issue we think of getting some user testing.
+User testing:
+
+## User scenarios (user testing)
+User scenario 1
+The user is nearby smoking zone.
+App sends the alert notification to the user.
+He does not want to smoke.
+Pass
+
+User scenario 2
+The user is nearby smoking zone.
+App sends the alert notification to the user.
+User wants to smoke.
+The app will take him to the call tab
+User decides to call someone.
+User's friends picked up the phone.
+
+The user started talking with the friend and eventually pass the smoking zone, discussion the exam date sheet with the friend.
+
+User scenario 3
+The user us nearby smoking zone.App sends the alert notification to the user.
+User wants to smoke.
+The app will take him to the call tab
+User decides to call someone.
+No one picked the call.
+App took him to 24/7 mentor program.
+User chat about the smoking craving with the mentor.
+User did not smoke.
+
+Insights of the user testing.
+As there are only limited locations and the user wants to quit smoking. User told us they will add all locations around there.
+And they will add only family members or friends to lost who cares about them. So they don't feel a sense of judgement.
+
+Our prototype design is finished and the initial user testings are done.
+<img width="786" alt="1000016882" src="https://github.com/user-attachments/assets/ba43b2b6-bb96-4213-b94f-9c4e9643abb1">
+
+Final prototype: 
+![1000016883](https://github.com/user-attachments/assets/40113c13-abd6-45bf-b9cc-dde4cc260d12)
+
+SUS evaluation of our prototype.
+We conducted Sus evaluation of our app which is attached in final report pdf.
+
+Trade show artefacts 
+Video
+Final prototype 
+2 minute pitch script 
+Poster
+Brochure 
+
+# Problem faced
+Problem faced throughout the semester were-
+Our initial prototype was based on a physical product that is attaching a tracker on the vape. But it was a bit difficult for us like how to make it social.
+Then we decided to have a location based prototype. And the problem we faced was how to implement location in the app or should we stimulate but with the help of coding team we were able to did this but we got 2 week behind but with the time we managed to finish on type because of hardware of the team.
+
+# People interacting with our app
+![1000016889](https://github.com/user-attachments/assets/57df9304-fbfb-4869-943e-e5609e3528a5)
+![1000016884](https://github.com/user-attachments/assets/0fbfb530-958f-413f-9483-4baa2b958b0c)
+![1000016886](https://github.com/user-attachments/assets/33940f7e-ac47-47d9-8584-079056c0881c)
+![1000016885](https://github.com/user-attachments/assets/994f17ac-d18f-4c2f-ad65-81695f3aca33)
+![1000016888](https://github.com/user-attachments/assets/218dd1d7-9db6-4d98-b436-06cf9e971d74)
+![1000016887](https://github.com/user-attachments/assets/81873aef-4c33-4718-8a8f-571e9016fd81)
+
+
+
+
+
+
+
+
 
 
 
