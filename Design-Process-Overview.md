@@ -104,6 +104,7 @@ Image 6 – Final iteration.
 ![image](https://github.com/user-attachments/assets/31d6e91e-6cbe-4d9b-8533-394ca726d7ae)
 
 Image 7 – User trying out our location-tracking feature.
+
 Image 8 and 9 below shows the inclusion of the health benefits to the streaks page, as well as an updated layout and design to our goal tracking page to make it more effective.
  
 ![image](https://github.com/user-attachments/assets/03616418-199e-4c05-b71f-3e3c028a87f9)
