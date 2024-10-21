@@ -204,7 +204,7 @@ Week 8 standup prototype: The proposed solution is mobile computing but how will
 ![1000016880](https://github.com/user-attachments/assets/3d393df0-3f10-4730-b9ef-e9490692d49c)
 
 To justify location we think about 
-physical cal map of uq with Lego to move around in the model, when the price moves to a specific location a notification comes on their phone - this is a simulation of the location notification.
+physical cal map of uq with Lego to move around in the model, when the price moves to a specific location a notification comes on their phone - this is a simulation of the location notification. We were also told that our social feature (social feed) was not going to satisfy the social computing aspect as it is very basic and simple. We decided to change our social component based on this and findings from user feedback.
 
 # Updated prototype 
 ![1000016881](https://github.com/user-attachments/assets/92d47f90-d8b0-431d-8d27-e267598bf177)
