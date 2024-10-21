@@ -148,7 +148,7 @@ In conclusion, Resist is an innovative approach to helping university students q
 
 
 
-References 
+## References 
 
 Sweeney, F., Sharmin, M. (2021). Investigating Electronic Nicotine Delivery System Use Habits and Contexts: Habits, Locations, and Situations from https://dl.acm.org/doi/10.1145/3441000.3441045
 
