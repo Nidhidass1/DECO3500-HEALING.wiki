@@ -41,10 +41,10 @@ Then open the local host link with your browser to see the result
 
 Team members:
 
- Luhara Weerawardhane
-Pranav  Krishna Biju
- Xingyu / Sean Fu
-Nidhi Dass
+ Luhara Weerawardhane,
+Pranav Krishna Biju,
+ Xingyu / Sean Fu,
+Nidhi Dass,
 Mahomed Karimshah
 
 
@@ -55,6 +55,8 @@ Resist is a mobile app designed to help University of Queensland students quit s
 Early research into apps like Smoke Free and Quit Now! showed they focused on education and reminders, lacking strong social features or customization. Our literature review highlighted the importance of social support and behavioural triggers in quitting smoking.
 We found that “providing social support to others is the biggest contributing factor” in quitting (Sweeney 2021), and that “cognitive behavioral therapy” is key to successful smoking cessation (Aigner 2023). These insights shaped our early design decisions. Initially in our sketches we planned on implementing social support using a social feed such as an online forum, where users would be able to post about their journey and their friends and family would be able to like and comment on their posts and gratify them. In our first standup, tutors helped us identify that a social feed didn’t fully leverage social/mobile technology. We also planned to integrate cognitive behavioural therapy through educational courses. See Image 1 below.
  
+![image](https://github.com/user-attachments/assets/03b66f46-884e-469d-a0db-c9186a46abb3)
+
 Image 1 – Sketches of initial design
 
 To further explore user needs, we conducted observation and interviews with university students. Our interviews revealed users needed support during moments of temptation, particularly in familiar smoking spots. They also found educational features unengaging, especially for stressed students with limited time. In our first round of interviews, one user expressed discomfort with the public social feed due to privacy concerns (Interview ID  202435001). We adjusted the app to focus more on private support and goal tracking. To do this, we planned on implementing an activity tracker that would track a user’s smoking habits, as well as implementing a mentor program where users would be able to talk to someone if they feel like they needed social support. See Image 2 below.
